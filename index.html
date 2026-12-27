@@ -312,7 +312,7 @@
     <div id="cover-screen" class="fixed inset-0 z-50 flex flex-col justify-end items-center min-h-[100dvh] w-full overflow-hidden transition-all duration-700 ease-in-out photo-fallback">
         <!-- Foto Pre-wedding Penuh (wajah di bagian atas/tengah tetap jernih) -->
         <img
-            src="images/cover.webp"
+            src="https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/cover.webp"
             alt="Farel & Nadya Prewedding Cover"
             class="absolute inset-0 w-full h-full object-cover object-top ken-burns"
             onerror="this.style.display='none'"
@@ -422,9 +422,10 @@
                 <!-- Arch Mini Couple Portrait -->
                 <div class="w-40 sm:w-44 aspect-[4/5] mx-auto my-6 rounded-t-full rounded-b-2xl overflow-hidden border-4 border-white/75 shadow-lg photo-fallback hover-lift" style="animation: scaleIn 1s ease-out 0.7s both;">
                     <img
-                        src="images/countdown.webp"
+                        src="https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/countdown.webp"
                         alt="Potret Farel & Nadya"
                         class="w-full h-full object-cover object-top"
+                        loading="lazy"
                         onerror="this.style.display='none'"
                     >
                 </div>
@@ -503,9 +504,10 @@
                     <div class="glass-panel rounded-3xl p-6 sm:p-7 text-center hover-lift">
                         <div class="w-40 h-52 mx-auto rounded-t-full rounded-b-2xl overflow-hidden border-4 border-white/75 shadow-md photo-fallback mb-5 hover-lift" style="animation: floatSlow 3s ease-in-out infinite;">
                             <img
-                                src="images/pria.webp"
+                                src="https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/pria.webp"
                                 alt="Farel Pratama"
                                 class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-110"
+                                loading="lazy"
                                 onerror="this.style.display='none'"
                             >
                         </div>
@@ -537,9 +539,10 @@
                     <div class="glass-panel rounded-3xl p-6 sm:p-7 text-center hover-lift">
                         <div class="w-40 h-52 mx-auto rounded-t-full rounded-b-2xl overflow-hidden border-4 border-white/75 shadow-md photo-fallback mb-5 hover-lift" style="animation: floatSlow 3s ease-in-out infinite 0.5s;">
                             <img
-                                src="images/wanita.webp"
+                                src="https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/wanita.webp"
                                 alt="Nadya Putri"
                                 class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-110"
+                                loading="lazy"
                                 onerror="this.style.display='none'"
                             >
                         </div>
@@ -1085,8 +1088,8 @@
                 console.warn('Gagal membaca parameter URL:', e);
             }
 
-            // 3. Musik Background dari File Audio Lokal
-            const bgMusic = new Audio('audio/Bruno Mars - Marry You.mp3');
+            // 3. Musik Background dari jsDelivr CDN
+            const bgMusic = new Audio('https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/audio/Bruno%20Mars%20-%20Marry%20You.mp3');
             bgMusic.loop = true;
             bgMusic.volume = 0.5;
             let isPlaying = false;
@@ -1228,46 +1231,46 @@
                 });
             }
 
-            // 7. Galeri Foto (Semua foto dari folder images kecuali logo footer) & Lightbox Modal
+            // 7. Galeri Foto (Semua foto dari CDN jsDelivr) & Lightbox Modal
             const galleryData = [
                 {
-                    src: 'images/cover.webp',
+                    src: 'https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/cover.webp',
                     caption: 'Moment Indah Bersama'
                 },
                 {
-                    src: 'images/countdown.webp',
+                    src: 'https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/countdown.webp',
                     caption: 'Menanti Hari Bahagia'
                 },
                 {
-                    src: 'images/pria.webp',
+                    src: 'https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/pria.webp',
                     caption: 'Mempelai Pria'
                 },
                 {
-                    src: 'images/wanita.webp',
+                    src: 'https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/wanita.webp',
                     caption: 'Mempelai Wanita'
                 },
                 {
-                    src: 'images/2.webp',
+                    src: 'https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/2.webp',
                     caption: 'Kebersamaan Kami'
                 },
                 {
-                    src: 'images/3.webp',
+                    src: 'https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/3.webp',
                     caption: 'Cinta yang Indah'
                 },
                 {
-                    src: 'images/4.webp',
+                    src: 'https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/4.webp',
                     caption: 'Langkah Menuju Selamanya'
                 },
                 {
-                    src: 'images/5.webp',
+                    src: 'https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/5.webp',
                     caption: 'Tawa dan Kenangan'
                 },
                 {
-                    src: 'images/7.webp',
+                    src: 'https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/7.webp',
                     caption: 'Dua Hati Satu Cinta'
                 },
                 {
-                    src: 'images/8.webp',
+                    src: 'https://cdn.jsdelivr.net/gh/Zalsainvitation/zalsainvitation-glassmorphism@main/images/8.webp',
                     caption: 'Bersama Hingga Akhir'
                 }
             ];
@@ -1298,7 +1301,7 @@
                     const btn = document.createElement('button');
                     btn.type = 'button';
                     btn.className = 'group aspect-[4/5] rounded-2xl overflow-hidden border border-white/75 shadow-sm photo-fallback cursor-pointer focus:outline-none';
-                    btn.innerHTML = `<img src="${item.src}" alt="${item.caption}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" onerror="this.style.display='none'">`;
+                    btn.innerHTML = `<img src="${item.src}" alt="${item.caption}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.style.display='none'">`;
                     btn.addEventListener('click', () => openLightbox(idx));
                     galleryGrid.appendChild(btn);
                 });
